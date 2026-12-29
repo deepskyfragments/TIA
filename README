@@ -1,23 +1,22 @@
-# Total Integration Analyzer (TIA)
+Total Integration Analyzer (TIA)
 
-**Know exactly how much time you've captured.**
+Know exactly how much time you've captured.
 
 TIA is a lightweight desktop tool designed for the Seestar astrophotography community. It calculates total integration time from the FITS headers of individual light frames, making it easier to review imaging sessions, compare telescopes, and prepare monthly or yearly astrophotography recaps.
 
-Vibecoded by **Tom Gleichmann with** ChatGPT lol · Version **2.3**
+Vibecoded by Tom Gleichmann with ChatGPT lol · Version 2.3
 
-!\[TIA 2.3 application preview and features](TIA\_2.3\_Release.png)*.*
 
-## Download
+Download
 
-Open the **Releases** section of this GitHub repository, select TIA v2.3, and download the Windows executable listed under **Assets**.
+Open the Releases section of this GitHub repository, select TIA v2.3, and download the Windows executable listed under Assets.
 
 * Windows desktop application; no installation or separate Python setup is required for the packaged executable.
 * The application runs locally and can be used offline.
 * Do not use the automatically generated “Source code (zip)” download if you only want the Windows executable.
 * The executable may be unsigned. Only run software from sources you trust.
 
-## Key features
+Key features
 
 * **Total integration time:** Automatically sum individual exposure times and count valid light frames.
 * **Recursive folder scanning:** Analyze `.fit` files in a selected folder and its subfolders.
@@ -29,7 +28,7 @@ Open the **Releases** section of this GitHub repository, select TIA v2.3, and do
 * **Bilingual interface:** English and German, with built-in documentation in both languages.
 * **Local metadata analysis:** No image processing or upload of astrophotography files.
 
-## Quick start
+Quick start
 
 1. Download and run the Windows executable.
 2. Click **Select folder or drive** and choose the folder or drive containing your original Seestar light frames.
@@ -39,8 +38,7 @@ Open the **Releases** section of this GitHub repository, select TIA v2.3, and do
 6. Use **Help** to open the built-in documentation.
 
 
-
-## File support and counting rules
+File support and counting rules
 
 TIA v2.3 scans only files with the `.fit` extension (case-insensitive). It reads the primary FITS header, checks for a light-frame image type, and obtains exposure duration from `EXPTIME` or `EXPOSURE`.
 
@@ -52,31 +50,33 @@ Files that do not meet the light-frame criteria, known stacked-image indicators,
 * Integration time is the sum of accepted exposures, not the elapsed time between the first and last capture.
 * Other FITS-producing setups may work if their headers follow the expected conventions, but support is not guaranteed.
 
-## Privacy and data handling
+
+Privacy and data handling
 
 For analysis, TIA reads FITS header metadata rather than image pixel data. The original files are opened read-only. The Python application has no image-upload feature or network-based processing.
 
 CSV reports are created only when you choose to export them and include the selected source-folder path and statistics. Review or redact that information before sharing reports publicly.
 
-## Feedback and bug reports
+
+Feedback and bug reports
 
 Please use the **Issues** tab for bugs, suggestions, and compatibility feedback. Include the TIA version, your Windows version, the telescope model, a description of the problem, and steps to reproduce it. Please remove private paths and other personal information from screenshots or header examples.
 
 Community feedback is particularly welcome for different Seestar models and large FITS collections.
 
-## About the project
+
+About the project
 
 I'm Tom Gleichmann, an astrophotographer and member of the Seestar community. I am not a professional programmer; TIA is a personal, AI-assisted (vibe-coded) community project that I created to help make integration-time statistics easier to access.
 
 I hope it is useful for your projects and annual astrophotography recaps.
 
-## Disclaimer
+
+Disclaimer
 
 TIA is provided as is, without any guarantee of accuracy, compatibility, or fitness for a particular purpose. Use it at your own discretion and verify important results independently. Keep backups of your data.
 
 This is an independent community project and is not affiliated with or endorsed by ZWO or Seestar.
-
-\---
 
 **vibecoded by Tom Gleichmann**
 
